@@ -14,7 +14,7 @@ A modular, extensible web application hosting various developer utilities. Built
 
 ### Prerequisites
 
-1. **Python 3.8+**
+1. **Python 3.11+**
 2. **Poppler** (required for PDF processing)
    - **Windows**: Download the binary from [oschwartz10612/poppler-windows](https://github.com/oschwartz10612/poppler-windows/releases), extract it, and add the `bin` folder to your `PATH`.
    - **macOS**: `brew install poppler`
