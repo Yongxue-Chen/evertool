@@ -12,7 +12,7 @@
     <p class="tool-desc">Convert PDF pages into transparent PNG images. Removes white backgrounds automatically.</p>
 
     <div class="alert alert-info">
-        <i class="fa-solid fa-circle-info"></i> Note: Large PDFs may take a few moments to process.
+        <i class="fa-solid fa-circle-info"></i> PDFs can contain up to {{ max_pdf_pages }} pages.
     </div>
 
     <form action="{{ url_for('pdf.convert') }}" method="POST" enctype="multipart/form-data" class="tool-form">
